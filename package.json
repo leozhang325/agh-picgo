@@ -1,0 +1,27 @@
+{
+  "name": "@leozhang325/picgo",
+  "version": "3.0.4",
+  "description": "Upload local images through a running PicGo server.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "license": "MIT",
+  "agnes": {
+    "plugins": [
+      {
+        "name": "@picgo/agh-plugin",
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ]
+      }
+    ],
+    "provides": [
+      "tool"
+    ]
+  },
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  }
+}
